@@ -1,0 +1,114 @@
+###
+POST http://localhost:8080/api/admin/songs
+Content-Type: application/json
+
+{
+  "title": "Title",
+  "artist": "Artist",
+  "genre": "Pop"
+}
+
+###
+GET http://localhost:8080/api/user/songs
+Content-Type: application/json
+
+###
+DELETE http://localhost:8080/api/songs/delete/3
+Content-Type: application/json
+
+###
+POST http://localhost:8080/api/songs/generate-playlist
+Content-Type: application/json
+
+{
+  "name": "Name",
+  "songIds": [4, 5, 6],
+  "ownerUserName": "Meelis90"
+}
+
+###
+POST http://localhost:8080/api/register
+Content-Type: application/json
+
+{
+  "userName": "Aqua1234",
+  "firstName": "Meelis",
+  "lastName": "Pun",
+  "email": "m1a22wi4s@gmail.com",
+  "password": "Aqua1234"
+}
+
+###
+GET http://localhost:8080/api/profile/Meelis90
+Content-Type: application/json
+
+###
+DELETE http://localhost:8080/api/user/Mart2003
+Content-Type: application/json
+
+###
+DELETE http://localhost:8080/api/user/Meelis90/playlists/3
+Content-Type: application/json
+
+###
+GET http://localhost:8080/api/user/Meelis90/playlist-statistics
+Content-Type: application/json
+
+###
+GET http://localhost:8080/api/questions
+Content-Type: application/json
+
+###
+GET http://localhost:8080/api/answers/8
+Content-Type: application/json
+
+###
+POST http://localhost:8080/api/answers
+Content-Type: application/json
+
+{
+  "userId": 3,
+  "userAnswer": 1
+}
+
+###
+POST http://localhost:8080/api/question
+Content-Type: application/json
+
+{
+  "question": "Question?"
+}
+
+###
+GET http://localhost:8080/api/answers/1
+Content-Type: application/json
+
+###
+POST http://localhost:8080/api/authenticate
+Content-Type: application/json
+
+{
+  "username": "Aqua1234",
+  "password": "Aqua1234"
+}
+
+###
+POST http://localhost:8080/api/admin/question
+Content-Type: application/json
+
+{
+  "question": "How do you typically spend your free time?"
+}
+
+###
+POST http://localhost:8080/api/admin/1/question/6
+Content-Type: application/json
+
+###
+POST http://localhost:8080/api/admin/answer
+Content-Type: application/json
+
+{
+  "choice": "a",
+  "answer": "Girls night out"
+}
